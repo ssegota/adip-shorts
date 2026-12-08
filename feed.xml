@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+ <channel>
+  <title>ADIP YouTube Shorts</title>
+  <link>https://www.adip.hr/</link>
+  <description>Raspored objava za kanal @ADIP1973</description>
+  <item>
+   <guid isPermaLink="false">adip-uzorak</guid>
+   <title>Uzorak za postavljanje (ne objavljuje se)</title>
+   <link>https://github.com/ssegota/adip-shorts/releases/download/v1/uzorak.mp4</link>
+   <enclosure url="https://github.com/ssegota/adip-shorts/releases/download/v1/uzorak.mp4" type="video/mp4" length="0"/>
+   <description>Ovaj zapis služi samo da Zapier pokaže polja. Nikad se ne objavljuje.
+
+#adip #pula</description>
+   <pubDate>Tue, 01 Dec 2026 12:00:00 +0100</pubDate>
+  </item>
+ </channel>
+</rss>
