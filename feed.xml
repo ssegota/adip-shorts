@@ -5,6 +5,18 @@
   <link>https://www.adip.hr/</link>
   <description>Raspored objava za kanal @ADIP1973</description>
   <item>
+   <guid isPermaLink="false">adip-W01</guid>
+   <title>Pulska zvjezdarnica na webu</title>
+   <link>https://github.com/ssegota/adip-shorts/releases/download/v1/W01_pulska-zvjezdarnica-na-webu.mp4</link>
+   <enclosure url="https://github.com/ssegota/adip-shorts/releases/download/v1/W01_pulska-zvjezdarnica-na-webu.mp4" type="video/mp4" length="0"/>
+   <description>Sve o Pulskoj zvjezdarnici na jednom mjestu: aktivnosti, radovi, posjeti i novosti s Monte Zara.
+
+www.adip.hr
+
+#adip #pulskazvjezdarnica #astronomija #pula</description>
+   <pubDate>Fri, 01 Jan 2027 18:00:00 +0100</pubDate>
+  </item>
+  <item>
    <guid isPermaLink="false">adip-D02</guid>
    <title>Celestron 8: teleskop iz izloga</title>
    <link>https://github.com/ssegota/adip-shorts/releases/download/v1/D02_celestron-8-teleskop-iz-izloga.mp4</link>
